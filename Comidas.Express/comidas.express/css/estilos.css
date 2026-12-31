@@ -1,0 +1,38 @@
+/* 1. Base */
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff8f1; color: #282129; font-family: system-ui, Segoe UI, Arial, sans-serif; line-height: 1.5; }
+a { color: #c74020; }
+.wrap { max-width: 1080px; margin: auto; padding: 0 22px; }
+/* 2. Encabezado */
+.hero { background: linear-gradient(120deg, #ed4931, #ff8e37); color: white; padding: 22px 0 40px; }
+.hero nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.hero nav a { color: white; text-decoration: none; margin-right: 14px; font-weight: 700; }
+.hero .logo { font-size: 1.5rem; font-weight: 900; }
+.hero .logo span { color: #ffe7ae; }
+.hero h1 { margin: 32px 0 0; font-size: clamp(2rem, 4vw, 3rem); }
+/* 3. Tarjetas y distribución */
+.content { padding-top: 28px; padding-bottom: 28px; }
+.card { background: white; border: 1px solid #f2e6db; border-radius: 18px; padding: 26px; box-shadow: 0 7px 30px #6b3b2316; }
+.card h2 { margin-top: 0; }
+.narrow { max-width: 470px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 22px; }
+/* 4. Formularios */
+label { display: block; font-weight: 650; margin: 16px 0; }
+input { display: block; width: 100%; margin-top: 7px; padding: 12px; border: 1px solid #d7c7bb; border-radius: 9px; font: inherit; }
+input:focus { outline: 2px solid #ff8c32; outline-offset: 1px; }
+button { width: 100%; padding: 14px 18px; background: #e94f2c; color: white; border: 0; border-radius: 10px; font: inherit; font-weight: 750; cursor: pointer; }
+button:hover { background: #bd371b; }
+/* 5. Productos */
+.product { display: flex; gap: 12px; align-items: center; border-top: 1px solid #f0e7e0; padding: 12px 0; }
+.emoji { font-size: 2.2rem; }
+.grow { flex: 1; }
+.price { color: #d74727; font-weight: 700; }
+.product label { font-size: .75rem; text-align: center; }
+.product input { width: 75px; }
+/* 6. Avisos y pedidos */
+.alert { background: #fff0eb; color: #8e2b16; border: 1px solid #ed9d88; border-radius: 12px; padding: 15px; }
+.success { background: #e7f8ec; color: #155d32; border: 1px solid #a4d9b5; border-radius: 12px; padding: 15px; }
+.row { display: flex; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid #eee3db; }
+.row small { display: block; color: #776d67; }
+footer { color: #86786f; text-align: center; padding: 25px; }
+@media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .card { padding: 18px; } }
